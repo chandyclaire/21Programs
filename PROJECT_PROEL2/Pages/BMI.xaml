@@ -11,12 +11,10 @@
             />
 
         <Entry x:Name="WeightEntry"
-            TextColor="Black"
             Placeholder="Enter weight (kg)"
             Keyboard="Numeric" />
 
         <Entry x:Name="HeightEntry"
-            TextColor="Black"
             Placeholder="Enter height (cm)"
             Keyboard="Numeric" />
 

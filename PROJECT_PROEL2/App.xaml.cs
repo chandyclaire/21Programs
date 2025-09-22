@@ -1,4 +1,5 @@
-﻿namespace PROJECT_PROEL2
+﻿
+namespace PROJECT_PROEL2
 {
     public partial class App : Application
     {
@@ -13,6 +14,13 @@
 
             window.Width = 550;
             window.Height = 800;
+            window.TitleBar = new TitleBar
+            {
+                BackgroundColor = Colors.White,
+                ForegroundColor = Colors.Black,
+                Title = "21 Programs",
+                Icon = "app_icon.png"
+            };
 
             return window;
         }
