@@ -16,8 +16,8 @@ namespace PROJECT_PROEL2
             window.Height = 800;
             window.TitleBar = new TitleBar
             {
-                BackgroundColor = Colors.White,
-                ForegroundColor = Colors.Black,
+                BackgroundColor = Colors.DarkGray,
+                ForegroundColor = Colors.White,
                 Title = "21 Programs",
                 Icon = "app_icon.png"
             };
